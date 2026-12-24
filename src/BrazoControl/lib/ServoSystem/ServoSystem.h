@@ -12,35 +12,38 @@
 #define MAX_ANGLE 180
 
 class ServoSystem {
-private:
-    static constexpr int16_t MAX_RIGHT_PW = 1180;       // Empírico
-    static constexpr int16_t MIN_RIGHT_PW = 350;        // Empírico
-    static constexpr int16_t SAFE_MAX_ATTACH_PW = 2400;
+ private:
+  static constexpr int16_t MAX_RIGHT_PW = 1180;  // Empírico
+  static constexpr int16_t MIN_RIGHT_PW = 350;   // Empírico
+  static constexpr int16_t SAFE_MAX_ATTACH_PW = 2400;
 
-    static constexpr int16_t MAX_LEFT_PW = 2300;        // Empírico
-    static constexpr int16_t MIN_LEFT_PW = 660;         // Empírico
+  static constexpr int16_t MAX_LEFT_PW = 2300;  // Empírico
+  static constexpr int16_t MIN_LEFT_PW = 660;   // Empírico
 
-    Servo leftServo;
-    Servo rightServo;
-    uint8_t leftServoPin;
-    uint8_t rightServoPin;
-    int16_t currentAngle;
+  Servo leftServo;
+  Servo rightServo;
+  uint8_t leftServoPin;
+  uint8_t rightServoPin;
+  int16_t currentAngle;
 
-    static int16_t getLeftPW(int16_t desiredAngle);
+  static int16_t getLeftPW(int16_t desiredAngle);
 
-    static int16_t getRightPW(int16_t desiredAngle);
+  static int16_t getRightPW(int16_t desiredAngle);
 
-    static int16_t invertAngle(int16_t angle);
+  static int16_t invertAngle(int16_t angle);
 
-public:
-    ServoSystem();
+  void attach();
 
-    ServoSystem(uint8_t leftServoPin, uint8_t rightServoPin);
+ public:
+  ServoSystem();
 
-    void quickSet(int16_t angle);
+  ServoSystem(uint8_t leftServoPin, uint8_t rightServoPin);
 
-    void smoothSet(int16_t angle);
+  void quickSet(int16_t angle);
+
+  void smoothSet(int16_t angle);
+
+  void detach();
 };
 
-
-#endif //SERVO_TEST_SERVOSYSTEM_H
+#endif  // SERVO_TEST_SERVOSYSTEM_H
