@@ -1,0 +1,53 @@
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  12/21/2026 01:09:07
+--------------------------------------------------------
+
+12/21/2026 01:09:17 [fix.exe] iFIX Demo System Running!
+
+12/21/2026 01:21:49 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 01:22:13 [IOCNTRL.EXE] Failed to stop driver [OPC]:    Process: C:\PROGRAM FILES (X86)\GE\IFIX\IOCNTRL.EXE   Win32 error: Cannot create another system semaphore.
+
+
+12/21/2026 01:22:18 [IOCNTRL.EXE] Failed to destroy driver [OPC]:    Process: C:\PROGRAM FILES (X86)\GE\IFIX\IOCNTRL.EXE   Win32 error: Cannot create another system semaphore.
+
+
+12/21/2026 01:22:20 [fix.exe] iFIX Software shutdown
+
+12/21/2026 01:22:20 [fix.exe] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  12/21/2026 10:59:33
+--------------------------------------------------------
+
+12/21/2026 10:59:44 [fix.exe] iFIX Demo System Running!
+
+12/21/2026 11:02:57 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 11:05:05 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 12:11:55 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 12:13:08 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 12:14:55 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 12:15:06 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 12:15:49 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 12:15:55 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 12:59:39 [IOCNTRL.EXE] Failed to destroy driver [OPC]:    Process: C:\PROGRAM FILES (X86)\GE\IFIX\IOCNTRL.EXE   Win32 error: Cannot create another system semaphore.
+
+
+12/21/2026 14:22:30 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/21/2026 14:22:56 [fix.exe] iFIX Software shutdown
+
+12/21/2026 14:22:56 [fix.exe] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+

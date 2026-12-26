@@ -1,0 +1,24 @@
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  8/23/2026 17:16:08
+--------------------------------------------------------
+
+8/23/2026 17:16:10 [fix.exe] iFIX Demo System Running!
+
+8/23/2026 17:19:58 [fix.exe] iFIX Software shutdown
+
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  8/23/2026 17:28:05
+--------------------------------------------------------
+
+8/23/2026 17:28:12 [IOCNTRL.EXE] Failed to launch driver [OPC]:    Process: C:\PROGRAM FILES (X86)\GE\IFIX\IOCNTRL.EXE   Win32 error: Cloud file cannot be retrieved from your cloud provider. Try agai8/23/2026 17:28:16 [fix.exe] iFIX Demo System Running!
+
+8/23/2026 17:37:04 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+8/23/2026 17:37:27 [fix.exe] iFIX Software shutdown
+
+8/23/2026 17:37:27 [fix.exe] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+

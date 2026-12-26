@@ -1,0 +1,48 @@
+Class,Identifiers,Address,Type,Initial Value,Comment
+VAR,META_CICLOS,C0,COUNTER,1,Cantidad total a procesar
+VAR,CICLOS_ACTUALES,C1,COUNTER,0,Placas depositadas en Estación C
+VAR,RIEL_VELOCIDAD,D0,WORD,0,Frecuencia del motor eje X
+VAR,RIEL_PW,D1,WORD,0,Duty cycle eje X
+
+VAR,TIEMPO_IMAN,D100,WORD,0,
+VAR,TIEMPO_ASENTAMIENTO,D101,WORD,0,Tiempo que se espera para continuar una vez que un sensor inductivo detectó la llega del pistón
+VAR,TIEMPO_DOBLADO,D102,WORD,0,El tiempo que demora el pistón en doblar la placa.
+VAR,BTN_PARADA,M1,BOOL,FALSE,Botón fin ciclo (NC)
+VAR,BTN_EMERGENCIA,M2,BOOL,FALSE,Parada emergencia (NC)
+VAR,FC_ESTACION_A,M3,BOOL,FALSE,Posición X origen
+VAR,SENS_B_Z_ARRIBA,M4,BOOL,FALSE,Posición X centro y Z retraído
+VAR,FC_ESTACION_C,M5,BOOL,FALSE,Posición X destino final
+VAR,BTN_ARRANQUE,M7,BOOL,FALSE,Botón inicio ciclo (NO)
+VAR,RIEL_DIR,M51,BOOL,FALSE,Dirección del cabezal eje X
+VAR,RIEL_ENABLE,M52,BOOL,FALSE,Habilitación driver eje X
+VAR,ACT_IMAN,M53,BOOL,FALSE,Sujeción de placa
+VAR,SENS_Z_ARRIBA_AC,M100,BOOL,FALSE,Z retraído (A y C)
+VAR,SENS_Z_ABAJO,M101,BOOL,FALSE,"Z extendido (A,B,C)"
+VAR,SENS_BRAZO,M102,BOOL,FALSE,Brazo sujeción estático
+VAR,SENS_DOBLEZ_FIN,M103,BOOL,FALSE,Pistón doblado extendido
+VAR,SL_INCREMENTO,M104,BOOL,FALSE,
+VAR,SL_RESET,M105,BOOL,FALSE,
+VAR,CINTA,M150,BOOL,FALSE,Activación de la cinta transportadora
+VAR,ACT_BRAZO_SUJ,M151,BOOL,FALSE,Inmoviliza chapa en B
+VAR,ACT_PISTON_Z,M152,BOOL,FALSE,Extensión vertical piston
+VAR,ACT_PISTON_DOBL,M153,BOOL,FALSE,Ejecuta el pliegue
+VAR,LUZ_ROJA,M154,BOOL,FALSE,Indicador Stop/PE
+VAR,LUZ_VERDE,M155,BOOL,FALSE,Indicador de marcha
+VAR,FLAG_ACTIVO,M202,BOOL,FALSE,El sistema está en movimiento
+VAR,FLAG_INC,M203,BOOL,FALSE,Flag para aumentar el contador el contador de ciclos procesados
+VAR,FLAG_ESPERAR,M204,BOOL,FALSE,
+VAR,FLAG_PARADA,M205,BOOL,FALSE,
+VAR,FLAG_EMERGENCIA,M206,BOOL,FALSE,
+VAR,FLAG_RETORNO,M207,BOOL,,
+VAR,BTN_INCREMENTO,M208,BOOL,FALSE,Suma 1 a la meta (contador de placas)
+VAR,BTN_RESET,M209,BOOL,FALSE,Reinicia la meta
+VAR,SC_PARADA,M501,BOOL,FALSE,
+VAR,SC_EMERGENCIA,M502,BOOL,FALSE,
+VAR,SC_INCREMENTO,M504,BOOL,FALSE,
+VAR,SC_RESET,M505,BOOL,FALSE,
+VAR,BTN_LIBERA_IMAN,M506,BOOL,FALSE,Desactivación manual post-PE
+VAR,SC_ARRANQUE,M507,BOOL,FALSE,
+VAR,RETORNO,S26,STEP,FALSE,Desplazamiento hacia la estación A
+VAR,TIMER_IMAN,T0,TIMER,0,Tiempo que demora el iman en actuar
+VAR,TIMER_ASENTAMIENTO,T1,TIMER,,
+VAR,TIMER_DOBLADO,T2,TIMER,,

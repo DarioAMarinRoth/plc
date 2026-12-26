@@ -1,0 +1,36 @@
+Executing task: UPDATESCU.EXE
+Executing task: NNTABLE.EXE
+Executing task: AADBACK.EXE
+Loading module: Q2ALARM.DLL
+Module loaded: Q2ALARM.DLL
+Executing task: SYSALERTQMGR.EXE
+Loading module: BTK_ETR.DLL
+Module loaded: BTK_ETR.DLL
+Executing task: BTKINIT.EXE
+Executing task: DBCVT.EXE
+Loading module: LDBA.DLL
+Module loaded: LDBA.DLL
+Loading module: ALMDATA.DLL
+Module loaded: ALMDATA.DLL
+Executing task: AREAASTG.EXE
+Executing task: ALMSUM.EXE
+Loading module: UDBA.DLL
+Module loaded: UDBA.DLL
+Executing task: FIXTOHIST.EXE
+Executing task: IFIXUASERVER.EXE
+Executing task: IOCNTRL.EXE
+Executing task: KEYSVC.EXE
+Executing task: IHFIXCTL.EXE
+Executing task: FIXBACKGROUNDSERVER.EXE
+Executing task: WORKSPACE.EXE
+Executing task: WSACTASK.EXE
+Executing task: SUMQDEL.EXE
+iFIX Demo System Running!
+Shutdown attempt in progress...
+Closing FIXBACKGROUNDSERVER.EXE
+Closing SUMQDEL.EXE
+Closing WSACTASK.EXE
+Closing IOCNTRL.EXE
+Closing ALMSUM.EXE
+Closing SYSALERTQMGR.EXE
+Closing NNTABLE.EXE

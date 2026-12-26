@@ -1,0 +1,47 @@
+Tag Name,Address,Data Type,Respect Data Type,Client Access,Scan Rate,Scaling,Raw Low,Raw High,Scaled Low,Scaled High,Scaled Data Type,Clamp Low,Clamp High,Eng Units,Description
+META_CICLOS,403585,Word,1,R/W,100,,,,,,,,,,Cantidad total a procesar
+CICLOS_ACTUALES,403586,Word,1,R/W,100,,,,,,,,,,Placas depositadas en Estación C
+RIEL_VELOCIDAD,404097,Word,1,R/W,100,,,,,,,,,,Frecuencia del motor eje X
+RIEL_PW,404098,Word,1,R/W,100,,,,,,,,,,Duty cycle eje X
+TIEMPO_IMAN,404197,Word,1,R/W,100,,,,,,,,,,
+TIEMPO_ASENTAMIENTO,404198,Word,1,R/W,100,,,,,,,,,,Tiempo que se espera para continuar una vez que un sensor inductivo detectó la llega del pistón
+TIEMPO_DOBLADO,404199,Word,1,R/W,100,,,,,,,,,,El tiempo que demora el pistón en doblar la placa.
+BTN_PARADA,002050,Boolean,1,R/W,100,,,,,,,,,,Botón fin ciclo (NC)
+BTN_EMERGENCIA,002051,Boolean,1,R/W,100,,,,,,,,,,Parada emergencia (NC)
+FC_ESTACION_A,002052,Boolean,1,R/W,100,,,,,,,,,,Posición X origen
+SENS_B_Z_ARRIBA,002053,Boolean,1,R/W,100,,,,,,,,,,Posición X centro y Z retraído
+FC_ESTACION_C,002054,Boolean,1,R/W,100,,,,,,,,,,Posición X destino final
+BTN_ARRANQUE,002056,Boolean,1,R/W,100,,,,,,,,,,Botón inicio ciclo (NO)
+RIEL_DIR,002100,Boolean,1,R/W,100,,,,,,,,,,Dirección del cabezal eje X
+RIEL_ENABLE,002101,Boolean,1,R/W,100,,,,,,,,,,Habilitación driver eje X
+ACT_IMAN,002102,Boolean,1,R/W,100,,,,,,,,,,Sujeción de placa
+SENS_Z_ARRIBA_AC,002149,Boolean,1,R/W,100,,,,,,,,,,Z retraído (A y C)
+SENS_Z_ABAJO,002150,Boolean,1,R/W,100,,,,,,,,,,"Z extendido (A,B,C)"
+SENS_BRAZO,002151,Boolean,1,R/W,100,,,,,,,,,,Brazo sujeción estático
+SENS_DOBLEZ_FIN,002152,Boolean,1,R/W,100,,,,,,,,,,Pistón doblado extendido
+SL_INCREMENTO,002153,Boolean,1,R/W,100,,,,,,,,,,
+SL_RESET,002154,Boolean,1,R/W,100,,,,,,,,,,
+CINTA,002199,Boolean,1,R/W,100,,,,,,,,,,Activación de la cinta transportadora
+ACT_BRAZO_SUJ,002200,Boolean,1,R/W,100,,,,,,,,,,Inmoviliza chapa en B
+ACT_PISTON_Z,002201,Boolean,1,R/W,100,,,,,,,,,,Extensión vertical piston
+ACT_PISTON_DOBL,002202,Boolean,1,R/W,100,,,,,,,,,,Ejecuta el pliegue
+LUZ_ROJA,002203,Boolean,1,R/W,100,,,,,,,,,,Indicador Stop/PE
+LUZ_VERDE,002204,Boolean,1,R/W,100,,,,,,,,,,Indicador de marcha
+FLAG_ACTIVO,002251,Boolean,1,R/W,100,,,,,,,,,,El sistema está en movimiento
+FLAG_INC,002252,Boolean,1,R/W,100,,,,,,,,,,Flag para aumentar el contador el contador de ciclos procesados
+FLAG_ESPERAR,002253,Boolean,1,R/W,100,,,,,,,,,,
+FLAG_PARADA,002254,Boolean,1,R/W,100,,,,,,,,,,
+FLAG_EMERGENCIA,002255,Boolean,1,R/W,100,,,,,,,,,,
+FLAG_RETORNO,002256,Boolean,1,R/W,100,,,,,,,,,,
+BTN_INCREMENTO,002257,Boolean,1,R/W,100,,,,,,,,,,Suma 1 a la meta (contador de placas)
+BTN_RESET,002258,Boolean,1,R/W,100,,,,,,,,,,Reinicia la meta
+SC_PARADA,002550,Boolean,1,R/W,100,,,,,,,,,,
+SC_EMERGENCIA,002551,Boolean,1,R/W,100,,,,,,,,,,
+SC_INCREMENTO,002553,Boolean,1,R/W,100,,,,,,,,,,
+SC_RESET,002554,Boolean,1,R/W,100,,,,,,,,,,
+BTN_LIBERA_IMAN,002555,Boolean,1,R/W,100,,,,,,,,,,Desactivación manual post-PE
+SC_ARRANQUE,002556,Boolean,1,R/W,100,,,,,,,,,,
+RETORNO,000027,Boolean,1,R/W,100,,,,,,,,,,Desplazamiento hacia la estación A
+TIMER_IMAN,401537,Word,1,R/W,100,,,,,,,,,,Tiempo que demora el iman en actuar
+TIMER_ASENTAMIENTO,401538,Word,1,R/W,100,,,,,,,,,,
+TIMER_DOBLADO,401539,Word,1,R/W,100,,,,,,,,,,

@@ -1,0 +1,14 @@
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  12/23/2026 14:41:00
+--------------------------------------------------------
+
+12/23/2026 14:41:11 [fix.exe] iFIX Demo System Running!
+
+12/23/2026 15:15:12 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/23/2026 15:15:35 [fix.exe] iFIX Software shutdown
+
+12/23/2026 15:15:35 [fix.exe] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
