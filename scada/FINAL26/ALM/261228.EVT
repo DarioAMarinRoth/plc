@@ -1,0 +1,48 @@
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  12/28/2026 15:10:22
+--------------------------------------------------------
+
+12/28/2026 15:10:34 [fix.exe] iFIX Demo System Running!
+
+12/28/2026 15:13:07 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 15:13:10 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 15:14:01 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 15:17:29 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 15:19:10 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 15:19:49 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 15:27:28 [WORKSPACE.EXE] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 16:34:45 [fix.exe] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 18:34:54 [fix.exe] enviro.c: Set_ExplorerShell(): Cannot find window class SecShellHelperWnd. Make sure SecShellHelper.exe is started with normal user privileges.
+
+12/28/2026 18:35:24 [fix.exe] iFIX Software shutdown
+
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  12/28/2026 19:08:02
+--------------------------------------------------------
+
+12/28/2026 19:08:13 [fix.exe] iFIX Demo System Running!
+
+12/28/2026 20:42:49 [fix.exe] iFIX Software shutdown
+
+
+
+--------------------------------------------------------
+PROFICY iFIX, EVENT LOG  12/28/2026 20:48:52
+--------------------------------------------------------
+
+12/28/2026 20:49:03 [fix.exe] iFIX Demo System Running!
+
+12/28/2026 22:03:11 [fix.exe] iFIX Software shutdown
+

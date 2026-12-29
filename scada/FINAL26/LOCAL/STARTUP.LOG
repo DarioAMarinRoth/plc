@@ -27,10 +27,4 @@ Executing task: WSACTASK.EXE
 Executing task: SUMQDEL.EXE
 iFIX Demo System Running!
 Shutdown attempt in progress...
-Closing FIXBACKGROUNDSERVER.EXE
-Closing SUMQDEL.EXE
-Closing WSACTASK.EXE
-Closing IOCNTRL.EXE
-Closing ALMSUM.EXE
-Closing SYSALERTQMGR.EXE
-Closing NNTABLE.EXE
+Shutdown attempt in progress...
